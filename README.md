@@ -19,15 +19,8 @@ I build scalable web apps, developer tools, and AI-powered products with a focus
 | [**hemolux**](https://github.com/Bhagyansh07/hemolux) | Non-invasive haemoglobin screening from smartphone conjunctiva images with a skin-tone fairness audit. | Python, PyTorch, ONNX |
 | [**ZTMCP-Proxy**](https://github.com/Bhagyansh07/ZTMCP-Proxy) | Zero-trust runtime mediation layer for securing MCP agents (proxy, eval harness, full trial results). | Python, Security, MCP |
 
-## More
-- [**cpp-dsa-practice**](https://github.com/Bhagyansh07/cpp-dsa-practice) - Reusable C++ DSA templates and practice snippets.
-- [**dev-snippets**](https://github.com/Bhagyansh07/dev-snippets) - Reusable TypeScript/Python snippets for faster development.
-
 ## Tech Stack
 `C++` `Data Structures & Algorithms` `TypeScript` `Python` `React` `Next.js` `FastAPI` `Node.js` `Supabase`
-
-## GitHub
-[![GitScore for Bhagyansh07](https://gitscore.dev/api/badge/Bhagyansh07.svg)](https://gitscore.dev/Bhagyansh07)
 
 ## Connect
 - GitHub: [@Bhagyansh07](https://github.com/Bhagyansh07)
