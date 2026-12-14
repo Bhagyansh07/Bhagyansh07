@@ -1,4 +1,4 @@
-﻿# Hi, I'm Bhagyansh Chandel 👋
+﻿﻿# Hi, I'm Bhagyansh Chandel 👋
 
 **Software Engineer & Full-Stack Developer** from Jaipur, India.  
 I build scalable web apps, developer tools, and AI-powered products with a focus on clean systems and real-world impact.
@@ -25,8 +25,7 @@ I build scalable web apps, developer tools, and AI-powered products with a focus
 ## GitHub
 [![GitScore for Bhagyansh07](https://gitscore.dev/api/badge/Bhagyansh07.svg)](https://gitscore.dev/Bhagyansh07)
 
-> Building in public. Focused on shipping useful products.
-
 ## Connect
 - GitHub: [@Bhagyansh07](https://github.com/Bhagyansh07)
 - Open to collaborations and opportunities
+
