@@ -1,4 +1,4 @@
-﻿# Hi, I'm Bhagyansh Chandel
+# Hi, I'm Bhagyansh Chandel
 
 **Software Engineer & Full-Stack Developer** from Jaipur, India.  
 I build scalable web apps, developer tools, and AI-powered products with a focus on clean systems and real-world impact.
